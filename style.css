@@ -8,4 +8,30 @@ Author: Your Name
     background: linear-gradient(rgba(10, 35, 66, 0.8), rgba(10, 35, 66, 0.8)), url('https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-1.2.1&auto=format&fit=crop&w=1900&q=80') center/cover no-repeat;
     /* ... rest of the styles ... */
 }
+.content-with-sidebar {
+    display: flex;
+    gap: 30px;
+}
+
+.main-content {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+}
+.content-with-sidebar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.main-content {
+    flex: 3;
+    min-width: 0; /* që përmbajtja të mos dalë jashtë */
+}
+
+.sidebar {
+    flex: 1;
+}
 

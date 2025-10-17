@@ -23,3 +23,16 @@ function akademi_scripts() {
     wp_enqueue_script('main-js', get_template_directory_uri() . '/assets/js/main.js', array(), '1.0', true);
 }
 add_action('wp_enqueue_scripts', 'akademi_scripts'); 
+
+function mytheme_register_sidebars() {
+    register_sidebar( array(
+        'name'          => __( 'Sidebar Blog', 'mytheme' ),
+        'id'            => 'sidebar-blog',
+        'description'   => __( 'Sidebar për faqen e blogut', 'mytheme' ),
+        'before_widget' => '<div id="%1$s" class="widget %2$s">',
+        'after_widget'  => '</div>',
+        'before_title'  => '<h3 class="widget-title">',
+        'after_title'   => '</h3>',
+    ) );
+}
+add_action( 'widgets_init', 'mytheme_register_sidebars' );
